@@ -1,4 +1,4 @@
-Looks like it works with
+Looks like it should work with
 
 * Hantek DSO-2090
 * Hantek DSO-2150
